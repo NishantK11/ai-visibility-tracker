@@ -2,7 +2,7 @@
 
 > Track how often ChatGPT, Perplexity and Gemini mention and cite a brand for the questions real buyers ask — and compare how the answers change between markets (India vs US vs UK).
 
-**Status:** 🚧 Building in public (started Dec 2026). This README is the design. Code is added as each roadmap item works — the roadmap below shows exactly what is done.
+**Status:** This README is the design. Code is added as each roadmap item works — the roadmap below shows exactly what is done.
 
 ---
 
